@@ -82,7 +82,7 @@ export default defineConfig(({ mode }) => {
     // server config
     server: {
       host: "0.0.0.0", // 服务器主机名，如果允许外部访问，可设置为"0.0.0.0"
-      port: 3004,
+      port: 3005,
       open: true, // 自动打开浏览器
       cors: true,
       hmr: {

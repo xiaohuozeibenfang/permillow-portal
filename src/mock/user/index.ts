@@ -1,9 +1,8 @@
-
 const menus = [
     {
         name: "权限管理",
-        path: "/permillow",
-        redirect: "/permillow/appList",
+        path: "/permissionManage",
+        redirect: "/permissionManage/appList",
         meta: {
             icon: "AppstoreOutlined",
             title: "权限管理",
@@ -12,8 +11,8 @@ const menus = [
         }, children: [
             {
                 name: "应用列表",
-                path: "/permillow/appList",
-                component: "/permillow/appList/index",
+                path: "/permissionManage/appList",
+                component: "/permillow/permissionManage/appList/index",
                 meta: {
                     title: "应用列表",
                     icon: "unordered-list-outlined",
@@ -27,4 +26,4 @@ const menus = [
     }
 ];
 
-export { menus };
+export {menus};

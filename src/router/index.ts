@@ -4,19 +4,19 @@ import { createRouter, createWebHistory, RouteRecordRaw } from "vue-router";
 const routes: Array<RouteRecordRaw> = [
   {
     path: "/",
-    redirect: "/permillow/appList"
+    redirect: "/permissionManage/appList"
   },
   {
     path: "/layout",
     name: "layout",
     component: () => import("@/layout/index.vue"),
-    redirect: "/permillow/appList",
+    redirect: "/permissionManage/appList",
     children: []
   },
   {
-    path: "/permillow/appList",
+    path: "/permillow/permissionManage/appList",
     name: "permillowAppList",
-    component: () => import("@/views/permillow/appList/index.vue"),
+    component: () => import("@/views/permillow/permissionManage/appList/index.vue"),
   },
   {
     path: "/:pathMatch(.*)*",
